@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TicketMatch — FC VOID</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TicketMatch</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Accueil</a></li>
+                <li><a href="#">Matchs</a></li>
+                <li><a href="#">Mes Réservations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Prochain match</h2>
+            <p><strong>Équipes :</strong> FC VOID vs Raja Club</p>
+            <p><strong>Date & Heure :</strong> 15 Mars 2025 à 20:00</p>
+            <p><strong>Stade :</strong> Grand Stade de Casablanca</p>
+        </section>
+
+        <section>
+            <h2>À propos du club</h2>
+            <p>Le FC VOID est un club mythique fondé pour dominer le terrain numérique...</p>
+        </section>
+    </main>
+
+
+
+    <section>
+    <h2>Réserver mon ticket</h2>
+    <form action="/submit-reservation" method="POST">
+        
+        <div>
+            <label for="nom">Nom complet :</label>
+            <input type="text" id="nom" name="nom" required>
+        </div>
+
+        <div>
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+            <label for="tel">Téléphone :</label>
+            <input type="tel" id="tel" name="tel">
+        </div>
+
+        <div>
+            <label for="match">Choisir le match :</label>
+            <select id="match" name="match">
+                <option value="raja">FC VOID vs Raja Club — 15/03/2025</option>
+                <option value="wydad">FC VOID vs Wydad AC — 22/03/2025</option>
+                <option value="far">FC VOID vs AS FAR — 05/04/2025</option>
+            </select>
+        </div>
+
+        <fieldset>
+            <legend>Catégorie de place :</legend>
+            <input type="radio" id="tribune" name="categorie" value="tribune">
+            <label for="tribune">Tribune</label>
+            
+            <input type="radio" id="virage" name="categorie" value="virage">
+            <label for="virage">Virage</label>
+            
+            <input type="radio" id="pelouse" name="categorie" value="pelouse">
+            <label for="pelouse">Pelouse</label>
+        </fieldset>
+
+        <div>
+            <label for="tickets">Nombre de tickets (1-10) :</label>
+            <input type="number" id="tickets" name="tickets" min="1" max="10" required>
+        </div>
+
+        <div>
+            <label for="com">Commentaire :</label><br>
+            <textarea id="com" name="commentaire" rows="4" cols="30"></textarea>
+        </div>
+
+        <div>
+            <input type="checkbox" id="cgu" name="cgu" required>
+            <label for="cgu">J'accepte les conditions générales</label>
+        </div>
+
+        <button type="submit">Réserver mon ticket</button>
+
+    </form>
+</section>
+
+    <footer>
+        <p>&copy; 2025 FC VOID — Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
